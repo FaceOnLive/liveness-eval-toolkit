@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liveness-eval-toolkit"
+version = "0.1.0"
+description = "Face liveness detection evaluation: APCER, BPCER, ACER, EER and ROC AUC from labelled scores."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["liveness", "presentation attack detection", "apcer", "bpcer", "acer", "evaluation"]
+dependencies = []
+
+[project.optional-dependencies]
+hub = ["httpx>=0.24"]
+
+[project.scripts]
+liveness-eval = "liveness_eval.cli:main"
+
+[tool.setuptools]
+packages = ["liveness_eval"]

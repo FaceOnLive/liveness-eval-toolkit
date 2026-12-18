@@ -1,0 +1,5 @@
+{
+  "description": "Face liveness detection evaluation toolkit: APCER, BPCER, ACER, EER and ROC AUC from labelled scores. Stdlib-only Python, ISO 30107-3 style.",
+  "topics": ["liveness-detection", "face-liveness", "presentation-attack-detection", "apcer", "bpcer", "anti-spoofing", "biometrics", "evaluation", "metrics", "face-anti-spoofing", "liveness-evaluation", "iso-30107-3", "ekyc", "python", "face-recognition"],
+  "homepage": "https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=repo&utm_campaign=liveness-eval-toolkit#fl-linux"
+}
